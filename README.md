@@ -32,7 +32,15 @@ scripts/
 tests/test_metrics.py
 ```
 
-## Quick start
+## Run everything on Colab (recommended)
+
+Open [`notebooks/run_experiments.ipynb`](notebooks/run_experiments.ipynb) in Colab
+([direct link](https://colab.research.google.com/github/Guolong-Zhao/Multi-language-Retrieval-/blob/main/notebooks/run_experiments.ipynb)),
+set `Runtime → Change runtime type → GPU`, then `Runtime → Run all`. Set `QUICK = True` in the config cell for a
+fast smoke test. It clones the repo, runs every experiment, selects the model on val, reports test results with
+significance tests, draws the figures, shows error analysis and a demo, and downloads `results.zip`.
+
+## Quick start (command line)
 
 ```bash
 pip install -r requirements.txt

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+checkpoints/
+data/processed/*
+!data/processed/splits.json
+results/*/
+!results/.gitkeep
+.ipynb_checkpoints/

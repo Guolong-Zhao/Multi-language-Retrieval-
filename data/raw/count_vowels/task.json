@@ -1,0 +1,9 @@
+{
+  "category": "string",
+  "queries": [
+    "count how many vowels are in a string",
+    "number of a, e, i, o, u characters in text",
+    "tally vowel letters case-insensitively"
+  ],
+  "author": "example"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "string",
+  "queries": [
+    "reverse a string character by character",
+    "return the text spelled backwards",
+    "mirror the characters of a string"
+  ],
+  "hard_negatives": [
+    "reverse_words",
+    "is_palindrome"
+  ],
+  "author": "example"
+}

@@ -1,0 +1,9 @@
+{
+  "category": "list",
+  "queries": [
+    "split a list into chunks of size n",
+    "break an array into consecutive groups with at most k elements",
+    "batch items into fixed-size pieces, last piece may be shorter"
+  ],
+  "author": "example"
+}

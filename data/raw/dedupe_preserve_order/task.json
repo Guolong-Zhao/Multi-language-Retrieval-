@@ -1,0 +1,12 @@
+{
+  "category": "list",
+  "queries": [
+    "remove duplicate elements from a list while keeping the original order",
+    "keep only the first occurrence of each item",
+    "get unique values without sorting them"
+  ],
+  "hard_negatives": [
+    "sort_unique"
+  ],
+  "author": "example"
+}

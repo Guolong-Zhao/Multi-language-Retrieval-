@@ -1,0 +1,12 @@
+{
+  "category": "file",
+  "queries": [
+    "read a text file and return its lines without trailing newlines",
+    "load every line of a file into a list",
+    "get the contents of a file as an array of strings, one per line"
+  ],
+  "hard_negatives": [
+    "count_lines_file"
+  ],
+  "author": "example"
+}

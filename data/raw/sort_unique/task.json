@@ -1,0 +1,12 @@
+{
+  "category": "list",
+  "queries": [
+    "return the distinct elements of a list in ascending order",
+    "sorted list of unique values",
+    "deduplicate and sort numbers"
+  ],
+  "hard_negatives": [
+    "dedupe_preserve_order"
+  ],
+  "author": "example"
+}

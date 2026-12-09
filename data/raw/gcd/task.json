@@ -1,0 +1,12 @@
+{
+  "category": "math",
+  "queries": [
+    "greatest common divisor of two integers",
+    "largest number that divides both a and b",
+    "euclidean algorithm for highest common factor"
+  ],
+  "hard_negatives": [
+    "lcm"
+  ],
+  "author": "example"
+}

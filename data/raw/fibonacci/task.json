@@ -1,0 +1,9 @@
+{
+  "category": "math",
+  "queries": [
+    "compute the nth fibonacci number",
+    "return element n of the sequence 0, 1, 1, 2, 3, 5, 8",
+    "iteratively sum the two previous terms n times"
+  ],
+  "author": "example"
+}

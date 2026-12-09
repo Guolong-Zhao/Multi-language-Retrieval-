@@ -1,0 +1,9 @@
+{
+  "category": "list",
+  "queries": [
+    "flatten an arbitrarily nested list into a single flat list",
+    "turn [[1, [2]], 3] into [1, 2, 3]",
+    "recursively unpack sublists"
+  ],
+  "author": "example"
+}

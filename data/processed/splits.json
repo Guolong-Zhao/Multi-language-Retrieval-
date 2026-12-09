@@ -1,0 +1,17 @@
+{
+  "chunk_list": "train",
+  "count_lines_file": "train",
+  "count_vowels": "train",
+  "dedupe_preserve_order": "test",
+  "fibonacci": "val",
+  "file_extension": "test",
+  "flatten_nested_list": "train",
+  "gcd": "train",
+  "is_palindrome": "train",
+  "is_prime": "train",
+  "lcm": "train",
+  "read_lines_file": "train",
+  "reverse_string": "train",
+  "reverse_words": "val",
+  "sort_unique": "train"
+}

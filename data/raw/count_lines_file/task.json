@@ -1,0 +1,12 @@
+{
+  "category": "file",
+  "queries": [
+    "count the number of lines in a file",
+    "how many lines does a text file have",
+    "line count of a file on disk"
+  ],
+  "hard_negatives": [
+    "read_lines_file"
+  ],
+  "author": "example"
+}

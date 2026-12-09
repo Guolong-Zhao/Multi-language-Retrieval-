@@ -1,0 +1,12 @@
+{
+  "category": "math",
+  "queries": [
+    "least common multiple of two numbers",
+    "smallest positive integer divisible by both a and b",
+    "lowest common multiple using gcd"
+  ],
+  "hard_negatives": [
+    "gcd"
+  ],
+  "author": "example"
+}

@@ -1,0 +1,12 @@
+{
+  "category": "string",
+  "queries": [
+    "reverse the order of words in a sentence",
+    "turn 'hello big world' into 'world big hello'",
+    "words backwards but each word keeps its spelling"
+  ],
+  "hard_negatives": [
+    "reverse_string"
+  ],
+  "author": "example"
+}

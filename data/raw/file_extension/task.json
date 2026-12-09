@@ -1,0 +1,9 @@
+{
+  "category": "file",
+  "queries": [
+    "get the extension of a filename",
+    "return the part after the last dot in a file path",
+    "suffix like .txt or .png from a path, empty if none"
+  ],
+  "author": "example"
+}

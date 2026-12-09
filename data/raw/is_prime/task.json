@@ -1,0 +1,9 @@
+{
+  "category": "math",
+  "queries": [
+    "check if a number is prime",
+    "determine whether n has no divisors other than 1 and itself",
+    "primality test by trial division"
+  ],
+  "author": "example"
+}

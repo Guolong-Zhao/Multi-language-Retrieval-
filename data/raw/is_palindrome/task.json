@@ -1,0 +1,12 @@
+{
+  "category": "string",
+  "queries": [
+    "check whether a string reads the same forwards and backwards ignoring case and punctuation",
+    "is this phrase a palindrome",
+    "test if text is symmetric after removing non-alphanumeric characters"
+  ],
+  "hard_negatives": [
+    "reverse_string"
+  ],
+  "author": "example"
+}

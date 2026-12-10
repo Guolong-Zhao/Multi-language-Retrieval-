@@ -1,0 +1,18 @@
+{
+  "category": "geography",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "test",
+  "queries": [
+    "Clamp latitude to the interval from minus ninety to ninety degrees.",
+    "A north-south coordinate overshot a pole. Limit it to the nearest legal latitude.",
+    "Return 90 for 97 and minus 90 for minus 102."
+  ],
+  "hard_negatives": [
+    "normalizeLongitude"
+  ],
+  "source": {
+    "python": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L509-L515",
+    "java": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L689-L691",
+    "javascript": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L636-L638"
+  }
+}

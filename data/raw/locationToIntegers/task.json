@@ -1,0 +1,16 @@
+{
+  "category": "geography",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Convert latitude and longitude into bounded integer coordinates for Plus Code encoding.",
+    "Prepare two scaled whole numbers from GPS coordinates before encoding them.",
+    "Transform decimal degrees into the integer grid representation used by the location encoder."
+  ],
+  "hard_negatives": [],
+  "source": {
+    "python": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L230-L259",
+    "java": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L667-L687",
+    "javascript": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L336-L354"
+  }
+}

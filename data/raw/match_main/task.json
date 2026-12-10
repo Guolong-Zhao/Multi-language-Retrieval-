@@ -1,0 +1,16 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Find the closest approximate occurrence of a pattern near an expected text position.",
+    "Where is the best nearby occurrence of a possibly misspelled phrase?",
+    "Locate a short excerpt around my estimated offset even if a few characters differ."
+  ],
+  "hard_negatives": [],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1212-L1240",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1550-L1571",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1438-L1458"
+  }
+}

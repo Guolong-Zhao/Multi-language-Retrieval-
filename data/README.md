@@ -59,4 +59,14 @@ This validates the data (missing languages, unknown references, duplicate querie
 
 > `data/processed/splits.json` is committed (everything else in `data/processed/` is git-ignored), so the whole team shares one split.
 
-The 15 tasks currently in `data/raw/` are **examples** to show the format and make the pipeline run; extend or replace them.
+## Current dataset
+
+The dataset contains the original 15 example tasks and 27 tasks collected from Google's diff-match-patch and Open Location Code libraries. Each task has one Python, Java and JavaScript implementation and three English queries, for a total of 126 functions and 126 queries.
+
+| Split | Tasks | Functions | Queries |
+| --- | ---: | ---: | ---: |
+| Train | 27 | 81 | 81 |
+| Validation | 7 | 21 | 21 |
+| Test | 8 | 24 | 24 |
+
+The [source manifest](sources/provenance.json) records the upstream revision and line range for each of the 81 collected functions. The [attribution notes](sources/README.md) describe how the snippets were extracted. The 81 new query descriptions are AI-drafted pilot annotations. The team should review the held-out descriptions and relevance labels before the final evaluation.

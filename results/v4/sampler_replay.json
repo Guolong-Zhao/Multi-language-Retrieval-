@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 1,
+    "added_draws": 69,
+    "unique_approved_pairs_seen_so_far": 69
+  },
+  {
+    "epoch": 2,
+    "added_draws": 69,
+    "unique_approved_pairs_seen_so_far": 72
+  },
+  {
+    "epoch": 3,
+    "added_draws": 69,
+    "unique_approved_pairs_seen_so_far": 76
+  }
+]

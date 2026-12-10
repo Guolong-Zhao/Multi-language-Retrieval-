@@ -1,0 +1,18 @@
+{
+  "model_name": "checkpoints/recommended-v1/best",
+  "pooling": "mean",
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 5e-06,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "temperature": 0.05,
+  "hard_negatives": true,
+  "symmetric": true,
+  "query_max_len": 64,
+  "code_max_len": 256,
+  "patience": 2,
+  "seed": 441,
+  "out_dir": "checkpoints/unixcoder-ft-v3",
+  "pool": "all"
+}

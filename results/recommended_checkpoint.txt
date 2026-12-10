@@ -1,0 +1,3 @@
+checkpoints/unixcoder-ft-v3/best
+V3 epoch 1: Hit@1 52.4%; Hit@5 85.7% (18/21); MRR 0.652. Recommended: unixcoder-ft-v3 (18/21, MRR 0.652).
+No held-out test queries scored.

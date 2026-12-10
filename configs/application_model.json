@@ -1,0 +1,4 @@
+{
+  "checkpoint": "checkpoints/unixcoder-ft-v3/best",
+  "selection": "Fixed-validation Hit@5 first; MRR breaks ties. Unchanged model retained if identical."
+}

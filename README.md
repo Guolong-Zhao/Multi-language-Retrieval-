@@ -3,9 +3,37 @@
 # Multi-language Semantic Code Retrieval
 **CS 441 · Fall 2026 · Team 3**
 
-Search Python, Java, and JavaScript implementations using an English description. The app returns ranked code, language, and a relevance score. The recommended model is the **V3 warm-start checkpoint, epoch 1**: 18/21 validation queries had a relevant function in the top five, compared with 17/21 for V1. The held-out test remains unscored.
+Search Python, Java, and JavaScript implementations using an English description. The app returns ranked code, language, and a relevance score. For the original 126-function notebook, the recommended model is the **V3 warm-start checkpoint, epoch 1**: 18/21 validation queries had a relevant function in the top five, compared with 17/21 for V1. The held-out test remains unscored.
 
-## Run the application
+## Demo: V5 search over 1,500 functions
+
+**Input:** `Given a pathname, return a single integer for its line count, not the individual lines.`
+
+**Recorded output:** The fixed-40 configuration ranked these matching implementations first in the published diagnostic run:
+
+| Rank | Language | Retrieved function ID |
+|---:|---|---|
+| 1 | Python | `count_lines_file/solution.py` |
+| 2 | Java | `count_lines_file/Solution.java` |
+| 3 | JavaScript | `count_lines_file/solution.js` |
+
+The demo prints the top five as JSON, including the language and code excerpt for each result. The example above is from the benchmark, not the held-out test.
+
+### Run the demo
+
+Use a CUDA environment with the [V5 dependencies and checkpoints](experiments/v5-1500/README.md#run-a-search). The fine-tuned UniXcoder V4 weights and tokenizer are available from the team and are not bundled in GitHub; Qwen's reranker is a separate public download.
+
+```sh
+git clone --branch cs441/v5-1500-fixed40 https://github.com/shengganda/Multi-language-Retrieval.git
+cd Multi-language-Retrieval/experiments/v5-1500
+unzip -n benchmark.zip -d benchmark
+python search.py --checkpoint /path/to/v4/best --reranker /path/to/qwen-snapshot \
+  --query "Given a pathname, return a single integer for its line count, not the individual lines."
+```
+
+The default is **fixed 40**. Add `--mode fast` for fixed 30. For performance numbers and the reproducible sweep, see the [V5 release notes](experiments/v5-1500/README.md).
+
+## Run the original 126-function notebook
 
 Use Python 3.12 or 3.13. From the extracted project folder. If using a Git checkout, run [the GitHub setup steps](docs/GITHUB_SETUP.md) to build and extract the datasets first:
 

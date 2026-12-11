@@ -1,0 +1,10 @@
+{
+  "approved_query_negative_pairs": 77,
+  "queries_with_new_negatives": 69,
+  "unique_negative_tasks": 61,
+  "one_negative": 61,
+  "two_negatives": 8,
+  "weak_query_count": 323,
+  "unchanged_train_queries": 440,
+  "unchanged_positive_pairs": 674
+}

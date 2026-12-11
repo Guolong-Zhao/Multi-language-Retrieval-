@@ -1,0 +1,22 @@
+query_id,query,v3_rank,v4_rank,movement
+diff_levenshtein#0,Count character edits represented by an existing sequence of changes.,8,6,unchanged_top5_status
+diff_levenshtein#1,How many single-character changes does this diff represent if a substitution costs one?,17,16,unchanged_top5_status
+diff_levenshtein#2,"Calculate the edit cost from the edit records, counting a replacement as one change per paired character.",1,1,unchanged_top5_status
+diff_prettyHtml#0,Render a list of text edits as HTML with additions and removals marked.,1,1,unchanged_top5_status
+diff_prettyHtml#1,I need browser markup that shows which text was inserted and which was deleted.,2,1,unchanged_top5_status
+diff_prettyHtml#2,Turn an edit script into escaped display markup for a visual comparison.,1,1,unchanged_top5_status
+diff_xIndex#0,Map an old character position to its corresponding position after the edits.,1,1,unchanged_top5_status
+diff_xIndex#1,I have a cursor in the before version. Where does it land in the after version given the diff?,1,1,unchanged_top5_status
+diff_xIndex#2,Account for insertions and deletions before an offset when translating it to the new text.,1,1,unchanged_top5_status
+fibonacci#0,compute the nth fibonacci number,1,1,unchanged_top5_status
+fibonacci#1,"return element n of the sequence 0, 1, 1, 2, 3, 5, 8",4,2,unchanged_top5_status
+fibonacci#2,iteratively sum the two previous terms n times,1,1,unchanged_top5_status
+patch_fromText#0,Read a textual patch file into patch objects.,4,3,unchanged_top5_status
+patch_fromText#1,Parse patch headers and change lines so the changes are ready to apply.,1,1,unchanged_top5_status
+patch_fromText#2,Turn a saved patch document back into editable patch records.,4,4,unchanged_top5_status
+patch_toText#0,Write patch objects as a textual patch file.,1,1,unchanged_top5_status
+patch_toText#1,Convert these patches to their portable text representation with location headers.,3,3,unchanged_top5_status
+patch_toText#2,I need a patch document I can save and later load from disk.,6,7,unchanged_top5_status
+reverse_words#0,reverse the order of words in a sentence,1,1,unchanged_top5_status
+reverse_words#1,turn 'hello big world' into 'world big hello',4,4,unchanged_top5_status
+reverse_words#2,words backwards but each word keeps its spelling,2,1,unchanged_top5_status

@@ -1,0 +1,16 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Make the character-to-bitmask table for a Bitap search pattern.",
+    "For each symbol in my pattern, mark all its positions in a bit mask.",
+    "Prepare positional bit flags for every distinct letter before fuzzy matching."
+  ],
+  "hard_negatives": [],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1348-L1362",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1699-L1711",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1585-L1594"
+  }
+}

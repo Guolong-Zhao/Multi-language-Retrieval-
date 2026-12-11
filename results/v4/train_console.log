@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5999.36it/s]
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.06s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.06s/it]
+epoch 0  val MRR=0.611 Hit@5=0.810
+epoch 1  loss=0.3432  val MRR=0.707 Hit@5=0.810  (37s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]
+epoch 2  loss=0.2184  val MRR=0.716 Hit@5=0.857  (36s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]
+epoch 3  loss=0.2001  val MRR=0.682 Hit@5=0.905  (36s)
+best val MRR=0.716; checkpoint at checkpoints/unixcoder-ft-v4/best

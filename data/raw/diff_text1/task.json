@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "test",
+  "queries": [
+    "Rebuild the original text from the unchanged and removed pieces of a diff.",
+    "I only have edit records and need the document as it looked before the change.",
+    "Drop insertions and join the remaining edit fragments in order."
+  ],
+  "hard_negatives": [
+    "diff_text2"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1080-L1093",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1367-L1375",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1283-L1291"
+  }
+}

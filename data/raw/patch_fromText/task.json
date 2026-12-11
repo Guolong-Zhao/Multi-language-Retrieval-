@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "val",
+  "queries": [
+    "Read a textual patch file into patch objects.",
+    "Parse patch headers and change lines so the changes are ready to apply.",
+    "Turn a saved patch document back into editable patch records."
+  ],
+  "hard_negatives": [
+    "patch_toText"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1789-L1859",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L2216-L2302",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L2091-L2159"
+  }
+}

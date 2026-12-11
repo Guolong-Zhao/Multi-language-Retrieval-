@@ -1,0 +1,26 @@
+{
+  "summary": [
+    {
+      "model": "V3",
+      "best_epoch": 1,
+      "hit_at_1_count": 11,
+      "hit_at_5_count": 18,
+      "hit_at_1": 0.5238095238095238,
+      "hit_at_5": 0.8571428571428571,
+      "mrr": 0.6516106442577031,
+      "validation_queries": 21
+    },
+    {
+      "model": "V4",
+      "best_epoch": 2,
+      "hit_at_1_count": 13,
+      "hit_at_5_count": 18,
+      "hit_at_1": 0.6190476190476191,
+      "hit_at_5": 0.8571428571428571,
+      "mrr": 0.7161281179138322,
+      "validation_queries": 21
+    }
+  ],
+  "recommendation": "V4",
+  "top5_changes": []
+}

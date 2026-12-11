@@ -1,0 +1,16 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "val",
+  "queries": [
+    "Count character edits represented by an existing sequence of changes.",
+    "How many single-character changes does this diff represent if a substitution costs one?",
+    "Calculate the edit cost from the edit records, counting a replacement as one change per paired character."
+  ],
+  "hard_negatives": [],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1110-L1134",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1398-L1420",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1316-L1340"
+  }
+}

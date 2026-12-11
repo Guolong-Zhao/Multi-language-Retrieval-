@@ -1,84 +1,100 @@
+> **Latest benchmark release:** [V5 with 1,500 functions and fixed-40 reranking](experiments/v5-1500/README.md).
+
 # Multi-language Semantic Code Retrieval
+**CS 441 · Fall 2026 · Team 3**
 
-CS 441 (Fall 2026) final project. Given a natural-language description, retrieve
-functions that implement it from a corpus written in **Python, Java and JavaScript**.
+Search Python, Java, and JavaScript implementations using an English description. The app returns ranked code, language, and a relevance score. For the original 126-function notebook, the recommended model is the **V3 warm-start checkpoint, epoch 1**: 18/21 validation queries had a relevant function in the top five, compared with 17/21 for V1. The held-out test remains unscored.
 
-* **Baseline:** TF-IDF + cosine similarity (plus BM25 and a no-identifier-splitting TF-IDF as extra lexical baselines)
-* **Zero-shot dense:** pretrained code encoders (CodeBERT, UniXcoder) as bi-encoders, no training
-* **Proposed:** bi-encoder fine-tuned with contrastive learning (InfoNCE, in-batch + hard negatives) on our own query–function pairs
-* **Metrics:** Hit@1, **Hit@5** (target ≥ 0.85), MRR, Recall@5, for the mixed-language pool and per language; paired significance tests
+## Demo: V5 search over 1,500 functions
 
-## Layout
+![Recorded V5 search for a file line count: Python, Java, and JavaScript at ranks 1 to 3](experiments/v5-1500/demo.svg)
 
-```
-data/raw/<task>/            hand-written tasks: task.json + solution.{py,java,js}   (see data/README.md)
-data/processed/             built by scripts/build_dataset.py (corpus, queries, frozen split)
-codesearch/
-  data.py                   loading, task-level split (no functionality leaks across splits)
-  text.py                   code-aware tokenizer (camelCase / snake_case splitting)
-  models/lexical.py         TF-IDF, BM25
-  models/dense.py           bi-encoder (mean/CLS pooling) on any HF model
-  train.py                  contrastive fine-tuning, val-based early stopping
-  evaluate.py               mixed + per-language evaluation, per-query logs
-  metrics.py, stats.py      Hit@k / MRR / Recall@k; bootstrap CI, permutation test, McNemar
-scripts/
-  build_dataset.py          validate data + split stats
-  evaluate.py               evaluate model(s) -> results/<tag>_<split>/
-  train.py                  fine-tune
-  compare.py                results table with 95% CIs + pairwise significance
-  plot.py                   report figures
-  search.py                 interactive demo (the "application")
-  run_all.sh                full experiment grid
-tests/test_metrics.py
-```
+**Input:** `Given a pathname, return a single integer for its line count, not the individual lines.`
 
-## Run everything on Colab (recommended)
+**Recorded output:** The fixed-40 configuration ranked these matching implementations first in the published diagnostic run:
 
-Open [`notebooks/run_experiments.ipynb`](notebooks/run_experiments.ipynb) in Colab
-([direct link](https://colab.research.google.com/github/Guolong-Zhao/Multi-language-Retrieval-/blob/main/notebooks/run_experiments.ipynb)),
-set `Runtime → Change runtime type → GPU`, then `Runtime → Run all`. Set `QUICK = True` in the config cell for a
-fast smoke test. It clones the repo, runs every experiment, selects the model on val, reports test results with
-significance tests, draws the figures, shows error analysis and a demo, and downloads `results.zip`.
+| Rank | Language | Retrieved function ID |
+|---:|---|---|
+| 1 | Python | `count_lines_file/solution.py` |
+| 2 | Java | `count_lines_file/Solution.java` |
+| 3 | JavaScript | `count_lines_file/solution.js` |
 
-## Quick start (command line)
+The demo prints the top five as JSON, including the language and code excerpt for each result. The example above is from the benchmark, not the held-out test.
 
-```bash
-pip install -r requirements.txt
-python scripts/build_dataset.py
-python scripts/evaluate.py --models tfidf bm25                       # baselines
-python scripts/evaluate.py --models dense --tag unixcoder-zs          # zero-shot
-python scripts/train.py --out-dir checkpoints/unixcoder-ft            # fine-tune (GPU recommended; CPU works for small data)
-python scripts/evaluate.py --models dense --model-name checkpoints/unixcoder-ft/best --tag unixcoder-ft
-python scripts/compare.py results/tfidf_test results/unixcoder-zs_test results/unixcoder-ft_test
-python scripts/plot.py    results/tfidf_test results/unixcoder-zs_test results/unixcoder-ft_test
-python scripts/search.py --model dense --model-name checkpoints/unixcoder-ft/best
+### Run the demo
+
+Use a CUDA environment with the [V5 dependencies and checkpoints](experiments/v5-1500/README.md#run-a-search). The fine-tuned UniXcoder V4 weights and tokenizer are available from the team and are not bundled in GitHub; Qwen's reranker is a separate public download.
+
+```sh
+git clone --branch cs441/v5-1500-fixed40 https://github.com/shengganda/Multi-language-Retrieval.git
+cd Multi-language-Retrieval/experiments/v5-1500
+unzip -n benchmark.zip -d benchmark
+python search.py --checkpoint /path/to/v4/best --reranker /path/to/qwen-snapshot \
+  --query "Given a pathname, return a single integer for its line count, not the individual lines."
 ```
 
-Or run everything: `bash scripts/run_all.sh`.
+The default is **fixed 40**. Add `--mode fast` for fixed 30. For performance numbers and the reproducible sweep, see the [V5 release notes](experiments/v5-1500/README.md).
 
-## Experimental protocol
+## Run the original 126-function notebook
 
-1. **Split by functionality** (task), ~70/15/15, stratified by category. Test tasks never appear in training.
-2. **Model selection on val only**: training keeps the epoch with best val MRR; ablations (hard negatives on/off, temperature, pooling, CodeBERT vs UniXcoder) are compared on val.
-3. **Final numbers on test**, once, for: TF-IDF, BM25, zero-shot CodeBERT/UniXcoder, fine-tuned CodeBERT/UniXcoder.
-4. **Retrieval pool** = all functions in the dataset (`--pool all`, default). Report the pool size: Hit@5 depends on it.
-5. **Significance**: paired permutation test on per-query MRR and exact McNemar test on Hit@5 (`scripts/compare.py`); 95% bootstrap CIs on every metric.
-6. **Per-language analysis**: pool and relevant set restricted to one language.
-7. **Error analysis**: `results/<tag>_test/per_query.jsonl` logs the top-10 for every query; look at hard-negative confusions.
+Use Python 3.12 or 3.13. From the extracted project folder. If using a Git checkout, run [the GitHub setup steps](docs/GITHUB_SETUP.md) to build and extract the datasets first:
 
-## Mapping to the grading rubric
+```sh
+python -m pip install -r requirements.txt ipywidgets jupyterlab
+python -m jupyterlab
+```
 
-| rubric item | where |
-|---|---|
-| Baseline + approach, justified | TF-IDF/BM25 vs zero-shot vs fine-tuned bi-encoder |
-| Training approach & hyperparameters | `codesearch/train.py` `TrainConfig`; saved to `checkpoints/*/train_config.json` |
-| Data collection & curation | `data/README.md`, `scripts/build_dataset.py` stats table |
-| Results clearly presented | `scripts/compare.py` tables, `scripts/plot.py` figures |
-| Statistical significance | `codesearch/stats.py` |
-| Code link (−30 if missing!) | this repository |
+Open `notebooks/CodeSearch.ipynb` and run the application cell. Choose the model and a language, enter a request, and click **Search**. A first dense query loads the model and indexes the fixed 126-function corpus for exhaustive dense mode; broad hybrid mode instead reranks a lexical shortlist. CPU is supported, but can take longer to start.
 
-## Group contributions
+```sh
+python scripts/demo.py "Find the largest integer that divides both inputs exactly." --lang python
+python scripts/demo.py "Find the largest integer that divides both inputs exactly." --lang java --method tfidf
+```
 
-| member | contributions |
-|---|---|
-| TODO | |
+The full archive contains `checkpoints/unixcoder-ft-v3/best/` (weights, config, tokenizer). For the small archive, either copy the checkpoint from the full archive into that path, or use `--method tfidf` or `--method bm25`. Do not substitute the untouched pretrained model when claiming fine-tuned results. The corpus includes source excerpts; some require upstream helpers and should not be copied as standalone drop-in implementations.
+
+### Grouped search
+
+In [`notebooks/CodeSearch.ipynb`](notebooks/CodeSearch.ipynb), run the application cell first, then run the **Grouped search** cell at the bottom. Enter an English query such as `Count the number of lines in a text file.`, select a corpus, model, and language, then click **Search groups**.
+
+| Corpus | Available models | How results are grouped |
+|---|---|---|
+| Fixed benchmark pool (126 functions) | TF-IDF, BM25, Hybrid, UniXcoder | Implementations of the same benchmark task across Python, Java, and JavaScript when **Language** is set to `all` |
+| Bundled large catalog (1,756 entries) | TF-IDF, BM25, Hybrid | Versions of the same function or method by language, repository, source file, and name |
+
+Each group shows its highest-ranked match from the first 20 results. Expand **Other implementations** to see the remaining versions within the selected language scope. For the large catalog, follow the [GitHub setup steps](docs/GITHUB_SETUP.md) to unpack `data/catalog_release.tar.gz` into `data/broad/`.
+
+TF-IDF and BM25 work with the source bundle. Hybrid uses TF-IDF to shortlist candidates and the fine-tuned V3 UniXcoder to rerank them. The standalone UniXcoder option searches the fixed pool with V3. For either V3 mode, keep `config.json`, `model.safetensors`, `tokenizer.json`, and `tokenizer_config.json` together in `checkpoints/unixcoder-ft-v3/best/`, or enter your extracted checkpoint directory in **Checkpoint**.
+
+## Reproduce validation only
+
+```sh
+python tests/test_metrics.py
+python tests/test_demo.py
+bash scripts/reproduce_validation.sh
+```
+
+The script runs on a CUDA machine such as ICRN, uses seed 441 and a frozen 126-document pool, and writes to a new directory. It does not score the test set. See `docs/REPORT.pdf` for configurations, results, limitations and links. For the second and third experiments, see `provenance/REPRODUCE_V2.md` and `docs/REPRODUCE_V3.md`. Exact results, software versions, logs, and comparisons are organized under `results/`. V3 uses 440 training queries and 674 positive pairs. V1 and V3 weights and tokenizer files are in the full archive.
+
+## Held-out test protocol
+
+The 24 held-out queries are not scored in this edition. Review their labels independently, reconcile disagreements without model rankings, freeze the consensus, then use the fixed 126-candidate pool and the already-selected V3 model. The independent two-reviewer kit is in the private submission bundle. The goal is 85% test Hit@5: 21/24 hits are needed. Never substitute validation results for that test claim.
+
+## Source and contributions
+
+[Project repository](https://github.com/shengganda/Multi-language-Retrieval/tree/394f8934046653f978fda2821c8ea6a8217b02b4). This handoff additionally contains the runnable notebook, expanded-training experiment, evidence, and review tooling. Repository history attributes the initial experiment code to Guolong and the pinned data expansion to the repository account `shengganda`. The group should verify the full roster and individual role statements before uploading; see `docs/SUBMISSION_CHECKLIST.md`. Code excerpts, modifications, origin revisions and licenses are documented in `data/sources/`.
+
+## Search more functions or index a repository
+
+The **large catalog** contains 1,756 function and method entries: 235 Python, 996 Java, and 525 JavaScript. Java overloads count separately; there are 1,285 distinct file-qualified names in total. Entries come from pinned versions of toolz, more-itertools, Apache Commons Lang, and Lodash. Each result links back to the original source and exact lines. See `data/broad/` for revisions, licenses, source manifests, and the catalog builder.
+
+```sh
+python scripts/demo.py --broad --stats
+python scripts/demo.py "Split an array into chunks of a given size." --broad --lang javascript
+python scripts/demo.py "Split an array into chunks of a given size." --broad --lang javascript --method tfidf
+python -m pip install -r requirements-index.txt
+python scripts/index_repository.py /path/to/your/checkout --out my-catalog.jsonl --name my-repo
+python scripts/demo.py "Find the largest matching value." --corpus my-catalog.jsonl --method hybrid
+```
+
+The larger catalog uses lexical candidate selection across every eligible function and up to 64 UniXcoder reranks. In the catalog, code and symbol/documentation signals are weighted 65/35 for shortlisting; hybrid scoring combines 85% dense cosine and 15% lexical relevance. Both are ranking scores, not probabilities. Hybrid settings were not evaluated on the formal holdout; the larger catalog is not a redefinition of the validated 126-document pool. The optional local indexer parses source without executing it; it covers named Python definitions, Java methods, and common named JavaScript declarations and arrow functions, skipping generated, test and vendor directories. It does not cover every language construct or guarantee that retrieved excerpts run standalone.

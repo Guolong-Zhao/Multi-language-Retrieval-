@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Serialize edit records as tab-separated operations with lengths and inserted text.",
+    "Compress this list of changes into a wire string using equals, minus and plus markers.",
+    "Store the changes compactly by keeping counts for retained and removed characters."
+  ],
+  "hard_negatives": [
+    "diff_fromDelta"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1136-L1158",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1430-L1458",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1351-L1367"
+  }
+}

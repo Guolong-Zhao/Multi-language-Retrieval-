@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "test",
+  "queries": [
+    "Rebuild the new text from unchanged and inserted pieces of a diff.",
+    "I have edit records and want to see the document after the changes.",
+    "Drop deletions and concatenate the remaining fragments in order."
+  ],
+  "hard_negatives": [
+    "diff_text1"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1095-L1108",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1382-L1390",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1299-L1307"
+  }
+}

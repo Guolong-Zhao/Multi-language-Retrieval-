@@ -1,0 +1,569 @@
+[
+  {
+    "task": "diff_commonPrefix",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L458-L484",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonPrefix",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L586-L595",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonPrefix",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L551-L573",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonSuffix",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L486-L513",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonSuffix",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L603-L614",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonSuffix",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L582-L605",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonOverlap",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L515-L555",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonOverlap",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L623-L661",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_commonOverlap",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L616-L654",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_charsToLines",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L444-L456",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_charsToLines",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L568-L578",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_charsToLines",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L532-L541",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_xIndex",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1027-L1057",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_xIndex",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1304-L1333",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_xIndex",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1218-L1243",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_prettyHtml",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1059-L1078",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_prettyHtml",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1340-L1360",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_prettyHtml",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1251-L1275",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text1",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1080-L1093",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text1",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1367-L1375",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text1",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1283-L1291",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text2",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1095-L1108",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text2",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1382-L1390",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_text2",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1299-L1307",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_levenshtein",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1110-L1134",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_levenshtein",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1398-L1420",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_levenshtein",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1316-L1340",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_toDelta",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1136-L1158",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_toDelta",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1430-L1458",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_toDelta",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1351-L1367",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_fromDelta",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1160-L1208",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_fromDelta",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1468-L1536",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "diff_fromDelta",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1378-L1425",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_main",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1212-L1240",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_main",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1550-L1571",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_main",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1438-L1458",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_alphabet",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1348-L1362",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_alphabet",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1699-L1711",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "match_alphabet",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1585-L1594",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_deepCopy",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1520-L1539",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_deepCopy",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1903-L1918",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_deepCopy",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1790-L1808",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_apply",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1541-L1627",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_apply",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1928-L2029",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_apply",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1819-L1916",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_toText",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1775-L1787",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_toText",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L2201-L2207",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_toText",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L2076-L2082",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_fromText",
+    "language": "python",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1789-L1859",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_fromText",
+    "language": "java",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L2216-L2302",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "patch_fromText",
+    "language": "javascript",
+    "source": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L2091-L2159",
+    "revision": "62f2e689f498f9c92dbc588c58750addec9b1654",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isValid",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L137-L182",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isValid",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L553-L627",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isValid",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L181-L240",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isShort",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L185-L199",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isShort",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L649-L655",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isShort",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L249-L260",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isFull",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L202-L227",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isFull",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L635-L641",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "isFull",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L269-L295",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "encode",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L262-L280",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "encode",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L292-L294",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "encode",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L311-L319",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "decode",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L329-L400",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "decode",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L302-L342",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "decode",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L437-L500",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "recoverNearest",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L403-L458",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "recoverNearest",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L460-L506",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "recoverNearest",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L517-L573",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "shorten",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L461-L506",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "shorten",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L424-L450",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "shorten",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L591-L628",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "clipLatitude",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L509-L515",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "clipLatitude",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L689-L691",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "clipLatitude",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L636-L638",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "normalizeLongitude",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L530-L540",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "normalizeLongitude",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L693-L704",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "normalizeLongitude",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L646-L654",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "locationToIntegers",
+    "language": "python",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L230-L259",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "locationToIntegers",
+    "language": "java",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L667-L687",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  },
+  {
+    "task": "locationToIntegers",
+    "language": "javascript",
+    "source": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L336-L354",
+    "revision": "448c1cb287d259c30c453474383a31467b632ac6",
+    "license": "Apache-2.0"
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB MIG 2g.20gb",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "transformers": "5.27.0",
+  "qwen_revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "configs_dense_lexical_rerank": {
+    "base20": [
+      20,
+      10,
+      20
+    ],
+    "depth30": [
+      30,
+      15,
+      30
+    ],
+    "depth40": [
+      40,
+      20,
+      40
+    ],
+    "wide20": [
+      40,
+      20,
+      20
+    ]
+  },
+  "sha256": {
+    "queries1500.jsonl": "53f1619980e207633f813d540b758e59d4d9c079cf4f3ccd8a9b2bd12767100a",
+    "functions1500.jsonl": "051a3cde0daf7fc467ad080fbb5d5324a5544c836cf9f69dfb4895da686f5395"
+  },
+  "diagnostic": {
+    "prior_baseline_rank_matches": 266,
+    "methods": {
+      "base20": {
+        "n": 266,
+        "mrr": 0.6809314297141555,
+        "hit@1_count": 151,
+        "hit@1": 0.5676691729323309,
+        "hit@3_count": 204,
+        "hit@3": 0.7669172932330827,
+        "hit@5_count": 223,
+        "hit@5": 0.8383458646616542,
+        "hit@10_count": 229,
+        "hit@10": 0.8609022556390977,
+        "hit@20_count": 233,
+        "hit@20": 0.8759398496240601,
+        "shortlist_hits": 233,
+        "median_ms": 355.19422350625973,
+        "p95_ms": 660.5420869891532,
+        "entered": [],
+        "exited": []
+      },
+      "depth30": {
+        "n": 266,
+        "mrr": 0.6994486164722147,
+        "hit@1_count": 157,
+        "hit@1": 0.5902255639097744,
+        "hit@3_count": 209,
+        "hit@3": 0.7857142857142857,
+        "hit@5_count": 227,
+        "hit@5": 0.8533834586466166,
+        "hit@10_count": 235,
+        "hit@10": 0.8834586466165414,
+        "hit@20_count": 240,
+        "hit@20": 0.9022556390977443,
+        "shortlist_hits": 240,
+        "median_ms": 529.5136299973819,
+        "p95_ms": 963.854954985436,
+        "entered": [
+          {
+            "id": "core:is_palindrome#2",
+            "query": "Does 'Was it a car or a cat I saw?' read identically in both directions once punctuation is removed?",
+            "baseline_rank": 30,
+            "new_rank": 1
+          },
+          {
+            "id": "core:lcm#4",
+            "query": "Compute the smallest common denominator for fractions whose denominators are 8 and 12.",
+            "baseline_rank": 29,
+            "new_rank": 4
+          },
+          {
+            "id": "core:reverse_string#4",
+            "query": "Produce the backwards spelling of the entire input, including punctuation.",
+            "baseline_rank": 30,
+            "new_rank": 2
+          },
+          {
+            "id": "new:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.containsIgnoreCase:1221#1",
+            "query": "Return true when the string 'Report.PDF' contains the substring 'port.pdf' ignoring case.",
+            "baseline_rank": 55,
+            "new_rank": 1
+          },
+          {
+            "id": "new:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.difference:1702#1",
+            "query": "For 'foobarbaz' and 'foobarqux', return 'qux', the portion of the second string that starts at the mismatch.",
+            "baseline_rank": 35,
+            "new_rank": 5
+          },
+          {
+            "id": "new:broad/lodash/lodash.js#xor:8623#2",
+            "query": "Calculate the symmetric difference of two arrays, eliminating duplicates in the output.",
+            "baseline_rank": 7,
+            "new_rank": 3
+          }
+        ],
+        "exited": [
+          {
+            "id": "core:diff_charsToLines#3",
+            "query": "Undo the line-compression step of a line diff without changing any insert/delete/equal tags.",
+            "baseline_rank": 4,
+            "new_rank": 7
+          },
+          {
+            "id": "core:match_main#5",
+            "query": "I need an index for a likely pattern occurrence in text, with a sentinel when no match is found.",
+            "baseline_rank": 4,
+            "new_rank": 7
+          }
+        ]
+      },
+      "depth40": {
+        "n": 266,
+        "mrr": 0.7077963931990194,
+        "hit@1_count": 159,
+        "hit@1": 0.5977443609022557,
+        "hit@3_count": 210,
+        "hit@3": 0.7894736842105263,
+        "hit@5_count": 232,
+        "hit@5": 0.8721804511278195,
+        "hit@10_count": 241,
+        "hit@10": 0.9060150375939849,
+        "hit@20_count": 247,
+        "hit@20": 0.9285714285714286,
+        "shortlist_hits": 248,
+        "median_ms": 735.6796424865024,
+        "p95_ms": 1215.5325080093462,
+        "entered": [
+          {
+            "id": "core:is_palindrome#2",
+            "query": "Does 'Was it a car or a cat I saw?' read identically in both directions once punctuation is removed?",
+            "baseline_rank": 30,
+            "new_rank": 1
+          },
+          {
+            "id": "core:lcm#4",
+            "query": "Compute the smallest common denominator for fractions whose denominators are 8 and 12.",
+            "baseline_rank": 29,
+            "new_rank": 4
+          },
+          {
+            "id": "core:read_lines_file#3",
+            "query": "I need the text records, not just a numeric count, from this local file.",
+            "baseline_rank": 25,
+            "new_rank": 5
+          },
+          {
+            "id": "core:reverse_string#4",
+            "query": "Produce the backwards spelling of the entire input, including punctuation.",
+            "baseline_rank": 30,
+            "new_rank": 3
+          },
+          {
+            "id": "new:extra_intersect_multiset#1",
+            "query": "For [a,a,a,b] and [a,a,c], keep two copies of a and nothing else.",
+            "baseline_rank": 31,
+            "new_rank": 1
+          },
+          {
+            "id": "new:broad/more-itertools/more_itertools/recipes.py#unique_everseen:496#1",
+            "query": "Remove duplicates from [4,1,4,3,1] but keep [4,1,3] in first-occurrence order without sorting.",
+            "baseline_rank": 39,
+            "new_rank": 3
+          },
+          {
+            "id": "new:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.removeEnd:5950#1",
+            "query": "Remove '.csv' only as an exact suffix of the filename, not when it occurs in the middle.",
+            "baseline_rank": 88,
+            "new_rank": 5
+          },
+          {
+            "id": "new:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.containsIgnoreCase:1221#1",
+            "query": "Return true when the string 'Report.PDF' contains the substring 'port.pdf' ignoring case.",
+            "baseline_rank": 55,
+            "new_rank": 1
+          },
+          {
+            "id": "new:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.difference:1702#1",
+            "query": "For 'foobarbaz' and 'foobarqux', return 'qux', the portion of the second string that starts at the mismatch.",
+            "baseline_rank": 35,
+            "new_rank": 4
+          },
+          {
+            "id": "new:broad/lodash/lodash.js#xor:8623#1",
+            "query": "Return values present in exactly one of the two input arrays, excluding values found in both.",
+            "baseline_rank": 49,
+            "new_rank": 2
+          },
+          {
+            "id": "new:broad/lodash/lodash.js#xor:8623#2",
+            "query": "Calculate the symmetric difference of two arrays, eliminating duplicates in the output.",
+            "baseline_rank": 7,
+            "new_rank": 4
+          }
+        ],
+        "exited": [
+          {
+            "id": "core:diff_charsToLines#3",
+            "query": "Undo the line-compression step of a line diff without changing any insert/delete/equal tags.",
+            "baseline_rank": 4,
+            "new_rank": 7
+          },
+          {
+            "id": "core:match_main#5",
+            "query": "I need an index for a likely pattern occurrence in text, with a sentinel when no match is found.",
+            "baseline_rank": 4,
+            "new_rank": 10
+          }
+        ]
+      },
+      "wide20": {
+        "n": 266,
+        "mrr": 0.6897367497305413,
+        "hit@1_count": 155,
+        "hit@1": 0.5827067669172933,
+        "hit@3_count": 206,
+        "hit@3": 0.7744360902255639,
+        "hit@5_count": 223,
+        "hit@5": 0.8383458646616542,
+        "hit@10_count": 229,
+        "hit@10": 0.8609022556390977,
+        "hit@20_count": 233,
+        "hit@20": 0.8759398496240601,
+        "shortlist_hits": 233,
+        "median_ms": 352.021971004433,
+        "p95_ms": 659.8388979909942,
+        "entered": [
+          {
+            "id": "new:broad/lodash/lodash.js#xor:8623#1",
+            "query": "Return values present in exactly one of the two input arrays, excluding values found in both.",
+            "baseline_rank": 49,
+            "new_rank": 2
+          },
+          {
+            "id": "new:broad/lodash/lodash.js#xor:8623#2",
+            "query": "Calculate the symmetric difference of two arrays, eliminating duplicates in the output.",
+            "baseline_rank": 7,
+            "new_rank": 2
+          }
+        ],
+        "exited": [
+          {
+            "id": "core:gcd#2",
+            "query": "Find the biggest equal segment length that can divide two whole-number lengths without a remainder.",
+            "baseline_rank": 2,
+            "new_rank": 21
+          },
+          {
+            "id": "core:gcd#3",
+            "query": "Reduce a ratio by returning the greatest integer that divides its numerator and denominator.",
+            "baseline_rank": 4,
+            "new_rank": 6
+          }
+        ]
+      }
+    }
+  },
+  "diagnostic_recommendation": "depth40",
+  "crosscheck_variant": "depth40",
+  "github_weak": {
+    "prior_baseline_rank_matches": 734,
+    "methods": {
+      "base20": {
+        "n": 734,
+        "mrr": 0.7648055869213035,
+        "hit@1_count": 464,
+        "hit@1": 0.6321525885558583,
+        "hit@3_count": 655,
+        "hit@3": 0.8923705722070845,
+        "hit@5_count": 674,
+        "hit@5": 0.9182561307901907,
+        "hit@10_count": 691,
+        "hit@10": 0.94141689373297,
+        "hit@20_count": 693,
+        "hit@20": 0.944141689373297,
+        "shortlist_hits": 693,
+        "median_ms": 225.6234330125153,
+        "p95_ms": 459.9477869924158,
+        "entered": [],
+        "exited": []
+      },
+      "depth40": {
+        "n": 734,
+        "mrr": 0.7770028409446114,
+        "hit@1_count": 479,
+        "hit@1": 0.6525885558583107,
+        "hit@3_count": 657,
+        "hit@3": 0.8950953678474114,
+        "hit@5_count": 678,
+        "hit@5": 0.9237057220708447,
+        "hit@10_count": 700,
+        "hit@10": 0.9536784741144414,
+        "hit@20_count": 703,
+        "hit@20": 0.9577656675749319,
+        "shortlist_hits": 704,
+        "median_ms": 497.18497299181763,
+        "p95_ms": 847.7777169900946,
+        "entered": [
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/ArrayUtils.java#ArrayUtils.add:312",
+            "query": "Inserts the specified element at the specified position in the array.",
+            "baseline_rank": 22,
+            "new_rank": 5
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/math/NumberUtils.java#NumberUtils.createNumber:320",
+            "query": "Creates a Number from a String.",
+            "baseline_rank": 29,
+            "new_rank": 3
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.abbreviate:260",
+            "query": "Abbreviates a String using ellipses.",
+            "baseline_rank": 27,
+            "new_rank": 1
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/ArrayUtils.java#ArrayUtils.reverse:6657",
+            "query": "Reverses the order of the given array in the given range.",
+            "baseline_rank": 36,
+            "new_rank": 2
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/math/NumberUtils.java#NumberUtils.compare:146",
+            "query": "Compares to short values numerically.",
+            "baseline_rank": 34,
+            "new_rank": 2
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/StringUtils.java#StringUtils.rightPad:7225",
+            "query": "Right pad a String with a specified String.",
+            "baseline_rank": 24,
+            "new_rank": 1
+          },
+          {
+            "id": "github:broad/lodash/lodash.js#compareAscending:4650",
+            "query": "Compares values to sort them in ascending order.",
+            "baseline_rank": 34,
+            "new_rank": 3
+          },
+          {
+            "id": "github:broad/lodash/lodash.js#mergeData:6516",
+            "query": "Merges the function metadata of `source` into `data`.",
+            "baseline_rank": 24,
+            "new_rank": 2
+          },
+          {
+            "id": "github:broad/lodash/lodash.js#mapCacheDelete:2203",
+            "query": "Removes `key` and its value from the map.",
+            "baseline_rank": 22,
+            "new_rank": 1
+          }
+        ],
+        "exited": [
+          {
+            "id": "github:broad/toolz/toolz/itertoolz.py#drop:347",
+            "query": "The sequence following the first n elements",
+            "baseline_rank": 4,
+            "new_rank": 7
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/ArrayUtils.java#ArrayUtils.indexOf:2388",
+            "query": "Finds the index of the given value in the array.",
+            "baseline_rank": 5,
+            "new_rank": 7
+          },
+          {
+            "id": "github:broad/commons-lang/src/main/java/org/apache/commons/lang3/Validate.java#Validate.notEmpty:936",
+            "query": "Validate that the specified argument array is neither null nor a length of zero (no elements); otherwise throwing an exception.",
+            "baseline_rank": 5,
+            "new_rank": 8
+          },
+          {
+            "id": "github:broad/lodash/lodash.js#defaultsDeep:12904",
+            "query": "This method is like `_.defaults` except that it recursively assigns default properties.",
+            "baseline_rank": 4,
+            "new_rank": 8
+          },
+          {
+            "id": "github:broad/lodash/lodash.js#toPairs:13798",
+            "query": "Creates an array of own enumerable string keyed-value pairs for `object` which can be consumed by `_.fromPairs`.",
+            "baseline_rank": 4,
+            "new_rank": 7
+          }
+        ]
+      }
+    }
+  }
+}

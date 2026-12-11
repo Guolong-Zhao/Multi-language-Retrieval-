@@ -1,0 +1,12 @@
+{
+  "added_tasks": 323,
+  "added_queries": 323,
+  "added_functions": 323,
+  "training_queries": 440,
+  "added_languages": {
+    "python": 83,
+    "java": 154,
+    "javascript": 86
+  },
+  "added_positive_pairs": 323
+}

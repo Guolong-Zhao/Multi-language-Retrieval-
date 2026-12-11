@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Count the matching characters at the start of two strings.",
+    "How far can I read from the left before these two pieces of text disagree?",
+    "For planet and plank, return 4."
+  ],
+  "hard_negatives": [
+    "diff_commonSuffix"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L458-L484",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L586-L595",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L551-L573"
+  }
+}

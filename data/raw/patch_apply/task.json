@@ -1,0 +1,16 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Apply a sequence of patches to a document and report which ones succeeded.",
+    "Update this text using stored patches, returning the revised text and individual outcomes.",
+    "Try each patch against the current document and retain its success flag."
+  ],
+  "hard_negatives": [],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L1541-L1627",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L1928-L2029",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L1819-L1916"
+  }
+}

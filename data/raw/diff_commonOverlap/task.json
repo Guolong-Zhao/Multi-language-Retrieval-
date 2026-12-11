@@ -1,0 +1,18 @@
+{
+  "category": "text_edits",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Measure how much the end of the first string matches the start of the second.",
+    "Find the largest number of trailing characters that can be reused when joining two pieces of text.",
+    "Joining abcd with cdef reuses two boundary characters."
+  ],
+  "hard_negatives": [
+    "diff_commonPrefix"
+  ],
+  "source": {
+    "python": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/python3/diff_match_patch.py#L515-L555",
+    "java": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/java/src/name/fraser/neil/plaintext/diff_match_patch.java#L623-L661",
+    "javascript": "https://github.com/google/diff-match-patch/blob/62f2e689f498f9c92dbc588c58750addec9b1654/javascript/diff_match_patch_uncompressed.js#L616-L654"
+  }
+}

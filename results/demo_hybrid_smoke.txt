@@ -1,0 +1,14 @@
+ICRN CPU. Real V1 checkpoint, offline weights, bundled catalog (1,756 overall), JavaScript filter (525 eligible), hybrid top-64 shortlisting.
+Query: Split an array into chunks of a given size
+Result excerpt from the successful CLI invocation:
+1  chunk            0.4386
+2  asciiToArray     0.3904
+3  arraySampleSize  0.3145
+4  baseSampleSize   0.3084
+5  stubArray        0.3070
+The correct first result is lodash/lodash.js lines 6903-6921. This example is not included in a benchmark test score.
+
+Final V3 smoke (same query, pool and CPU path): trained model loaded offline; exit 0.
+1  chunk            0.4651
+2  asciiToArray     0.3662
+3  arraySampleSize  0.3200

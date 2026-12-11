@@ -1,0 +1,18 @@
+{
+  "category": "geography",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "train",
+  "queries": [
+    "Recognize a valid full Plus Code.",
+    "Can this location code identify an area without a reference location?",
+    "Check whether the supplied code is valid and globally resolvable."
+  ],
+  "hard_negatives": [
+    "isShort"
+  ],
+  "source": {
+    "python": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L202-L227",
+    "java": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L635-L641",
+    "javascript": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L269-L295"
+  }
+}

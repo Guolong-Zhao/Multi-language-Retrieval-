@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="748" viewBox="0 0 1080 748" role="img" aria-labelledby="title desc">
+<title id="title">CS 441 multilingual code search demo</title>
+<desc id="desc">A recorded fixed-40 search for counting lines in a file ranks Python first, Java second, and JavaScript third.</desc>
+<rect x="0" y="0" width="1080" height="748" rx="26" fill="#0c1321" stroke="none"/>
+<rect x="36" y="30" width="1008" height="57" rx="13" fill="#142239" stroke="none"/>
+<text x="58" y="66" fill="#93d9ec" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" xml:space="preserve">CS 441  /  CODE SEARCH</text>
+<text x="792" y="66" fill="#b5c9e4" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" xml:space="preserve">RECORDED DEMO</text>
+<text x="46" y="142" fill="#e6edf8" font-family="DejaVu Sans, sans-serif" font-size="42" font-weight="700" xml:space="preserve">One query. Three languages.</text>
+<rect x="46" y="171" width="988" height="107" rx="15" fill="#152742" stroke="#2c4765"/>
+<text x="70" y="202" fill="#95e1ec" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" xml:space="preserve">ENGLISH QUERY</text>
+<text x="70" y="238" fill="#e6edf8" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" xml:space="preserve">Given a pathname, return a single integer for its line count,</text>
+<text x="70" y="266" fill="#e6edf8" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" xml:space="preserve">not the individual lines.</text>
+<text x="46" y="320" fill="#9db6d7" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" xml:space="preserve">TOP 3 RESULTS SHOWN</text>
+<text x="668" y="320" fill="#9db6d7" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" xml:space="preserve">1,500 functions  /  Fixed 40</text>
+<rect x="46" y="338" width="988" height="174" rx="12" fill="#111e32" stroke="#263a56"/>
+<rect x="63" y="351" width="39" height="35" rx="8" fill="#85dfbd" stroke="none"/>
+<text x="76" y="375" fill="#101a29" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" xml:space="preserve">1</text>
+<text x="119" y="374" fill="#85dfbd" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" xml:space="preserve">Python</text>
+<text x="293" y="374" fill="#b7c9df" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">count_lines_file/solution.py</text>
+<text x="119" y="403" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">def nlines(path):</text>
+<text x="119" y="421" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">    n = 0</text>
+<text x="119" y="439" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">    with open(path, &quot;rb&quot;) as f:</text>
+<text x="119" y="457" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">        for _ in f:</text>
+<text x="119" y="475" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">            n += 1</text>
+<text x="119" y="493" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">    return n</text>
+<rect x="46" y="525" width="988" height="79" rx="12" fill="#111e32" stroke="#263a56"/>
+<rect x="63" y="538" width="39" height="35" rx="8" fill="#ffd08e" stroke="none"/>
+<text x="76" y="562" fill="#101a29" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" xml:space="preserve">2</text>
+<text x="119" y="561" fill="#ffd08e" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" xml:space="preserve">Java</text>
+<text x="293" y="561" fill="#b7c9df" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">count_lines_file/Solution.java</text>
+<text x="119" y="590" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">return r.lines().count();</text>
+<rect x="46" y="617" width="988" height="79" rx="12" fill="#111e32" stroke="#263a56"/>
+<rect x="63" y="630" width="39" height="35" rx="8" fill="#f5e294" stroke="none"/>
+<text x="76" y="654" fill="#101a29" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" xml:space="preserve">3</text>
+<text x="119" y="653" fill="#f5e294" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" xml:space="preserve">JavaScript</text>
+<text x="293" y="653" fill="#b7c9df" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">count_lines_file/solution.js</text>
+<text x="119" y="682" fill="#e1eaf5" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" xml:space="preserve">return txt.split(&quot;\n&quot;).length - (txt.endsWith(&quot;\n&quot;) ? 1 : 0);</text>
+<text x="46" y="726" fill="#9db6d7" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" xml:space="preserve">Recorded diagnostic query result · source excerpts · not a live interface</text>
+</svg>

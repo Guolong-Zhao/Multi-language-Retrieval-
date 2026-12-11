@@ -1,0 +1,18 @@
+{
+  "category": "geography",
+  "author": "Upstream project contributors (code); Codex (draft retrieval queries)",
+  "split": "test",
+  "queries": [
+    "Shorten a full Plus Code using a nearby reference location.",
+    "Which leading digits of this address code can I omit when sharing it with a neighbor?",
+    "Produce a local version of a full code relative to a known latitude and longitude."
+  ],
+  "hard_negatives": [
+    "recoverNearest"
+  ],
+  "source": {
+    "python": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/python/openlocationcode/openlocationcode.py#L461-L506",
+    "java": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/java/src/main/java/com/google/openlocationcode/OpenLocationCode.java#L424-L450",
+    "javascript": "https://github.com/google/open-location-code/blob/448c1cb287d259c30c453474383a31467b632ac6/js/src/openlocationcode.js#L591-L628"
+  }
+}

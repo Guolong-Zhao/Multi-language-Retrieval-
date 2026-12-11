@@ -7,6 +7,8 @@ Search Python, Java, and JavaScript implementations using an English description
 
 ## Demo: V5 search over 1,500 functions
 
+![Recorded V5 search for a file line count: Python, Java, and JavaScript at ranks 1 to 3](experiments/v5-1500/demo.svg)
+
 **Input:** `Given a pathname, return a single integer for its line count, not the individual lines.`
 
 **Recorded output:** The fixed-40 configuration ranked these matching implementations first in the published diagnostic run:

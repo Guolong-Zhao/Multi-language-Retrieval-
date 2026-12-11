@@ -1,3 +1,5 @@
+> **Latest benchmark release:** [V5 with 1,500 functions and fixed-40 reranking](experiments/v5-1500/README.md).
+
 # Multi-language Semantic Code Retrieval
 **CS 441 · Fall 2026 · Team 3**
 

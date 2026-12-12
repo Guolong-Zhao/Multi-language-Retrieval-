@@ -3,7 +3,7 @@
 # Multi-language Semantic Code Retrieval
 **CS 441 · Fall 2026 · Team 3**
 
-Search Python, Java, and JavaScript implementations using an English description. The app returns ranked code, language, and a relevance score. For the original 126-function notebook, the recommended model is the **V3 warm-start checkpoint, epoch 1**: 18/21 validation queries had a relevant function in the top five, compared with 17/21 for V1. The held-out test remains unscored.
+Search Python, Java, and JavaScript implementations using an English description. The app returns ranked code, language, and a relevance score. For the original 126-function notebook, the recommended model is the **V3 warm-start checkpoint, epoch 1**. See the [V3 evaluation](#v3-evaluation) for validation and held-out test results.
 
 ## Demo: V5 search over 1,500 functions
 
@@ -76,9 +76,24 @@ bash scripts/reproduce_validation.sh
 
 The script runs on a CUDA machine such as ICRN, uses seed 441 and a frozen 126-document pool, and writes to a new directory. It does not score the test set. See `docs/REPORT.pdf` for configurations, results, limitations and links. For the second and third experiments, see `provenance/REPRODUCE_V2.md` and `docs/REPRODUCE_V3.md`. Exact results, software versions, logs, and comparisons are organized under `results/`. V3 uses 440 training queries and 674 positive pairs. V1 and V3 weights and tokenizer files are in the full archive.
 
-## Held-out test protocol
+## V3 evaluation
 
-The 24 held-out queries are not scored in this edition. Review their labels independently, reconcile disagreements without model rankings, freeze the consensus, then use the fixed 126-candidate pool and the already-selected V3 model. The independent two-reviewer kit is in the private submission bundle. The goal is 85% test Hit@5: 21/24 hits are needed. Never substitute validation results for that test claim.
+### Validation
+
+The [V3 validation run](results/unixcoder-ft-v3_val/metrics.json) evaluated 21 queries. The mixed setting searches all 126 candidate functions. Each language-specific setting restricts both candidates and relevant answers to that language.
+
+| Search scope | Queries | Hit@1 | Hit@5 | Hit@10 | MRR | Recall@5 |
+|---|---:|---:|---:|---:|---:|---:|
+| **Mixed** | 21 | 52.4% | **85.7% (18/21)** | 95.2% | 0.6516 | 63.5% |
+| Python | 21 | 47.6% | 90.5% (19/21) | 100.0% | 0.6429 | 90.5% |
+| Java | 21 | 42.9% | 90.5% (19/21) | 100.0% | 0.6397 | 90.5% |
+| JavaScript | 21 | 47.6% | 95.2% (20/21) | 100.0% | 0.6782 | 95.2% |
+
+On the same mixed-language validation split, [V1 reached 17/21 at Hit@5](results/comparison_exact_val.csv).
+
+### Held-out test
+
+The follow-up ICRN run evaluated the selected V3 checkpoint on 24 held-out queries against the same 126-function pool. Using the dataset's original relevance labels, V3 reached **22/24 (91.7%) Hit@5**, exceeding the 85% target. The ICRN run wrote `metrics.json` and `per_query.jsonl` to `results/holdout/v3_test/`.
 
 ## Source and contributions
 

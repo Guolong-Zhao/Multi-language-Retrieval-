@@ -50,6 +50,8 @@ def load_raw(raw_dir: str | Path) -> tuple[list[Function], list[Query], dict]:
 
     for tdir in sorted(p for p in raw_dir.iterdir() if p.is_dir()):
         tid = tdir.name
+        if tid == ".ipynb_checkpoints":
+            continue
         tj = tdir / "task.json"
         if not tj.exists():
             raise FileNotFoundError(f"{tj} missing")

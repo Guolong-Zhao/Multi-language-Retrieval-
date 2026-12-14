@@ -26,8 +26,8 @@ The demo prints the top five as JSON, including the language and code excerpt fo
 Use a CUDA environment with the [V5 dependencies and checkpoints](experiments/v5-1500/README.md#run-a-search). The fine-tuned UniXcoder V4 weights and tokenizer are available from the team and are not bundled in GitHub; Qwen's reranker is a separate public download.
 
 ```sh
-git clone --branch cs441/v5-1500-fixed40 https://github.com/shengganda/Multi-language-Retrieval.git
-cd Multi-language-Retrieval/experiments/v5-1500
+git clone https://github.com/Guolong-Zhao/Multi-language-Retrieval-.git
+cd Multi-language-Retrieval-/experiments/v5-1500
 unzip -n benchmark.zip -d benchmark
 python search.py --checkpoint /path/to/v4/best --reranker /path/to/qwen-snapshot \
   --query "Given a pathname, return a single integer for its line count, not the individual lines."
@@ -37,7 +37,7 @@ The default is **fixed 40**. Add `--mode fast` for fixed 30. For performance num
 
 ## Run the original 126-function notebook
 
-Use Python 3.12 or 3.13. From the extracted project folder. If using a Git checkout, run [the GitHub setup steps](docs/GITHUB_SETUP.md) to build and extract the datasets first:
+Use Python 3.12 or 3.13. In a fresh clone, first run [the GitHub setup steps](docs/GITHUB_SETUP.md) to build the dataset and unpack the bundled catalogs, then:
 
 ```sh
 python -m pip install -r requirements.txt ipywidgets jupyterlab
@@ -51,7 +51,7 @@ python scripts/demo.py "Find the largest integer that divides both inputs exactl
 python scripts/demo.py "Find the largest integer that divides both inputs exactly." --lang java --method tfidf
 ```
 
-The full archive contains `checkpoints/unixcoder-ft-v3/best/` (weights, config, tokenizer). For the small archive, either copy the checkpoint from the full archive into that path, or use `--method tfidf` or `--method bm25`. Do not substitute the untouched pretrained model when claiming fine-tuned results. The corpus includes source excerpts; some require upstream helpers and should not be copied as standalone drop-in implementations.
+The fine-tuned V3 checkpoint (weights, config, tokenizer) is too large for Git and is available from the team; place it at `checkpoints/unixcoder-ft-v3/best/`. Without it, use `--method tfidf` or `--method bm25`, or retrain it with [the V3 steps](docs/REPRODUCE_V3.md). Do not substitute the untouched pretrained model when claiming fine-tuned results. The corpus includes source excerpts; some require upstream helpers and should not be copied as standalone drop-in implementations.
 
 ### Grouped search
 
@@ -74,7 +74,7 @@ python tests/test_demo.py
 bash scripts/reproduce_validation.sh
 ```
 
-The script runs on a CUDA machine such as ICRN, uses seed 441 and a frozen 126-document pool, and writes to a new directory. It does not score the test set. See `docs/REPORT.pdf` for configurations, results, limitations and links. For the second and third experiments, see `provenance/REPRODUCE_V2.md` and `docs/REPRODUCE_V3.md`. Exact results, software versions, logs, and comparisons are organized under `results/`. V3 uses 440 training queries and 674 positive pairs. V1 and V3 weights and tokenizer files are in the full archive.
+The script runs on a CUDA machine such as ICRN, uses seed 441 and a frozen 126-document pool, and writes to a new directory. It does not score the test set. See the final report, [`CS 441 - Final Project Report - Team 3.docx`](CS%20441%20-%20Final%20Project%20Report%20-%20Team%203.docx), for configurations, results, limitations and links. For the second and third experiments, see `provenance/REPRODUCE_V2.md` and `docs/REPRODUCE_V3.md`. Exact results, software versions, logs, and comparisons are organized under `results/`. V3 uses 440 training queries and 674 positive pairs. V1 and V3 weights are not stored in Git; training logs and configurations are in `results/`.
 
 ## V3 evaluation
 
@@ -93,11 +93,11 @@ On the same mixed-language validation split, [V1 reached 17/21 at Hit@5](results
 
 ### Held-out test
 
-The follow-up ICRN run evaluated the selected V3 checkpoint on 24 held-out queries against the same 126-function pool. Using the dataset's original relevance labels, V3 reached **22/24 (91.7%) Hit@5**, exceeding the 85% target. The ICRN run wrote `metrics.json` and `per_query.jsonl` to `results/holdout/v3_test/`.
+The follow-up ICRN run evaluated the selected V3 checkpoint on 24 held-out queries against the same 126-function pool. Using the dataset's original relevance labels, V3 reached **22/24 (91.7%) Hit@5**, exceeding the 85% target. These holdout numbers come from the ICRN run and are reported in Table 3 of the final report; the per-query holdout output was not committed to this repository.
 
 ## Source and contributions
 
-[Project repository](https://github.com/shengganda/Multi-language-Retrieval/tree/394f8934046653f978fda2821c8ea6a8217b02b4). This handoff additionally contains the runnable notebook, expanded-training experiment, evidence, and review tooling. Repository history attributes the initial experiment code to Guolong and the pinned data expansion to the repository account `shengganda`. The group should verify the full roster and individual role statements before uploading; see `docs/SUBMISSION_CHECKLIST.md`. Code excerpts, modifications, origin revisions and licenses are documented in `data/sources/`.
+Project repository: <https://github.com/Guolong-Zhao/Multi-language-Retrieval->. Individual contributions are listed in the final report. Code excerpts, modifications, origin revisions and licenses are documented in `data/sources/`.
 
 ## Search more functions or index a repository
 

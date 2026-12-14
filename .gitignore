@@ -8,3 +8,4 @@ data/processed/*
 results/*/
 !results/.gitkeep
 .ipynb_checkpoints/
+.DS_Store
